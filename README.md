@@ -8,14 +8,27 @@
   <img src="https://img.shields.io/badge/Team-IIUC__x86-00FF41?style=flat&labelColor=0d1117" alt="Team IIUC_x86" />
 </p>
 
-```bash
+<!-- ```bash
 sam@ironside:~$ cat about.md
 [+] Handle : [sam_in_Ironside](https://ctftime.org/user/200225)
 [+] Role   : Developer | CTF Player
 [+] Team   : IIUC_x86 & IIUC Cypher Punks
 [+] Base   : Bangladesh
-```
-s
+``` -->
+
+```html
+<p align="left">
+  <code>sam@ironside:~$ cat about.md</code>
+</p>
+
+<pre>
+[+] Handle : <a href="https://ctftime.org/user/200225">sam_in_Ironside</a>
+[+] Role   : Developer | CTF Player
+[+] Team   : IIUC_x86 & IIUC Cypher Punks
+[+] Base   : Bangladesh
+</pre>
+
+
 ## 🏆 CTF Achievements
 
 ### 🇧🇩 National
