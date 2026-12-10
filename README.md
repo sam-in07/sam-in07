@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=%24+whoami;sam_in_Ironside;Developer+%7C+CTF+Player;Break+it.+Learn+it.+Secure+it." alt="sam_in_Ironside | Backend-Developer | CTF Player" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=%24+whoami;sam_in_Ironside;Backend-Developer+%7C+CTF+Player;Break+it.+Learn+it.+Secure+it." alt="sam_in_Ironside | Backend-Developer | CTF Player" />
 </p>
 
 <p align="center">
