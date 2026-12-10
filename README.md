@@ -12,7 +12,7 @@
 sam@ironside:~$ cat about.txt
 [+] Handle : sam_in_Ironside
 [+] Role   : Developer | CTF Player
-[+] Team   : IIUC_x86
+[+] Team   : IIUC_x86 & IIUC Cypher Punks
 [+] Base   : Bangladesh
 ```
 
