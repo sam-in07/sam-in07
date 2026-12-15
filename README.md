@@ -35,7 +35,7 @@ sam@ironside:~$ cat about.md
 
 | Competition | Round | Rank | Status |
 |---|---|---|---|
-| EWU CTF | Preliminary | 87th | Qualified |
+| EWU CTF | Preliminary | **87th** | Qualified |
 | EWU CTF | Final (Onsite) | 🔥 **6th** | 
 | National Cyber Drill 2026 | Preliminary | **42th** / 96 teams | Qualified |
 | RUET CSE Fest 2K27 CTF | Preliminary | **30th** / 227 teams | Qualified |
