@@ -40,7 +40,7 @@ sam@ironside:~$ cat about.md
 | **National Cyber Drill 2026** | Preliminary | 🟢 **42nd / 96 teams** | 🟢 Qualified | `05-12-2026` | IIUC Cypher Punks
 | **RUET CSE Fest 2K27 CTF** | Preliminary | 🟢 **30th / 227 teams** | 🟢 Qualified | `08-12-2026` | IIUC Cypher Punks
 | **National Cyber Drill 2026** | Onsite | 🟢 **Loading** | 🟢 Loading | `09-01-2027` | IIUC Cypher Punks
-| **RUET CSE Fest 2K27 CTF** | Onsite | 🟢 **Loading**  | 🟢 Loading | `02-02-2027` | IIUC Cypher Punks
+| **RUET CSE Fest 2K27 CTF** | Onsite | 🟢 **Loading**  | 🟢 Loading | `02-01-2027` | IIUC Cypher Punks
 
 <!-- RUET onsite final: | RUET CSE Fest 2K27 CTF | Final (Onsite) | __th | -->
 
