@@ -33,12 +33,12 @@ sam@ironside:~$ cat about.md
 
 ### 🇧🇩 National
 
-| Competition | Round | Rank | Status | TIME
-|---|---|---|---|---|
-| EWU CTF | Preliminary | **87th** | Qualified | 8-5-2026
-| EWU CTF | Final (Onsite) | 🔥 **9th** |---| 28-6-2026
-| National Cyber Drill 2026 | Preliminary | **42th** / 96 teams | Qualified | 5-12-2026
-| RUET CSE Fest 2K27 CTF | Preliminary | **30th** / 227 teams | Qualified | 8-12-2026
+| 🏆 Competition | 🎯 Round | 🥇 Rank | 📌 Status | 📅 Date |  👥 Team 
+|:---|:---:|:---:|:---:|:---:|:---:|
+| **EWU RoboFest CTF** | Preliminary | 🟢 **87th** | 🟢 Qualified | `08-05-2026` | from_IIUC
+| **EWU RoboFest CTF** | Final (Onsite) | 🏆 **9th** | 🥇 Top 10 | `28-06-2026` | from_IIUC
+| **National Cyber Drill 2026** | Preliminary | 🟢 **42nd / 96 teams** | 🟢 Qualified | `05-12-2026` | IIUC Cypher Punks
+| **RUET CSE Fest 2K27 CTF** | Preliminary | 🟢 **30th / 227 teams** | 🟢 Qualified | `08-12-2026` | IIUC Cypher Punks
 
 <!-- RUET onsite final: | RUET CSE Fest 2K27 CTF | Final (Onsite) | __th | -->
 
